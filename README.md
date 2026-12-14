@@ -47,5 +47,5 @@ An interactive prototype for a $2M grant-funded mental health support system for
 
 ## 📫 Connect with me
 - **LinkedIn:** [linkedin.com/in/gramelroselljr](https://www.linkedin.com/in/gramelroselljr)
-- **Email:** gramelrosell@students.belhaven.edu
+- **Email:** gramelrosell@outlook.com
 - **Location:** Based in Jackson, Mississippi · seeking roles in Atlanta, Texas, and across the Southeastern U.S., plus remote
